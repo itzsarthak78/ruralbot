@@ -49,7 +49,7 @@ from pytgcalls.types.raw import AudioParameters, VideoParameters
 
 API_ID = int(os.getenv("API_ID", "33847972"))
 API_HASH = os.getenv("API_HASH", "a3497ce74ac32988fc5e94b1bf04f3df")
-BOT_TOKEN = os.getenv("BOT_TOKEN", "9150837871:AAFikQPC1fQi4K16pOnoqYzYC4pu3WKocBk)
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9150837871:AAFikQPC1fQi4K16pOnoqYzYC4pu3WKocBk")
 
 VOICE_ACTIVE_THRESHOLD_RMS = float(os.getenv("VOICE_ACTIVE_THRESHOLD_RMS", "220.0"))
 VOICE_HOLD_SECONDS = float(os.getenv("VOICE_HOLD_SECONDS", "0.35"))
