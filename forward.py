@@ -2030,7 +2030,7 @@ if __name__ == "__main__":
     finally:
         try: loop.run_until_complete(loop.shutdown_asyncgens())
         except Exception: pass
-        loop.close()"""
+        loop.close()
 ╔══════════════════════════════════════════════════════════════╗
 ║              RURAL USERBOT  ·  v1.0                          ║
 ║  Fancy UI · Custom Font · Ghost Typing · VC Stream · Admin   ║
